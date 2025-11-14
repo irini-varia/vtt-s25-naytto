@@ -1,0 +1,460 @@
+@font-face {
+    font-family: 'Open Sans';
+    src: url(OpenSans-Medium.ttf);
+}
+
+@font-face {
+    font-family: 'exa';
+    src: url(LexendExa-VariableFont_wght.ttf);
+}
+
+@font-face {
+    font-family: 'op light';
+    src: url(OpenSans-Light.ttf);
+}
+
+
+
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    font-family: "Open Sans";
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    margin: 0;
+}
+
+h2 {
+    margin:0;
+    font-size: 24px;
+}
+
+h3 {
+    margin-top: 48px;
+    margin-bottom: 16px;
+    font-size: 24px;
+
+}
+
+h4 {
+    margin: 0;
+    font-size: 16px;
+}
+
+h5 {
+    margin: 0;
+    font-size: 30px;
+
+}
+
+a {
+    text-decoration: none;
+}
+
+
+* {
+    box-sizing: border-box;
+}
+
+.projekti-banneri {
+    background-color: #75f88b;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px 160px;
+    padding: 30px 0;
+    font-family: "exa";
+}
+
+.tehtävänanto-info {
+    font-size: 20px;
+}
+
+.tehtävänanto-info__maili {}
+
+.tehtävänanto-info__maili__nimi {}
+
+.ikonit {
+    font-size: 20px;
+}
+
+.ikonit__linkkit {}
+
+.ikonit__linkkit {}
+
+.fontit {
+    font-size: 20px;
+}
+
+
+.sivu {
+    display: flex;
+    background-color: #ffffff;
+    margin: 0;
+}
+
+.sivun-yläpalkki {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    background-color: #000000;
+    justify-content: space-between;
+    height: 88px;
+    align-items: center;
+
+
+}
+
+
+.content {
+    flex-wrap: wrap;
+    flex: 1;
+    font-size: 23px;
+    justify-content: space-between;
+    max-width: 1900px;
+    margin: 0px 105px;
+    width: 90%;
+}
+
+.sivun-yläpalkki a:any-link {
+    color: white;
+}
+
+.musta-rivi__left {
+    display: flex;
+    flex-direction: row;
+}
+
+.musta-rivi__left__logo {
+    display: flex;
+    flex-direction: row;
+}
+
+.musta-rivi__left__logo :after {
+    content: "|";
+    margin: 0 9px;
+}
+
+.musta-rivi__left__logo__linkki {}
+
+.musta-rivi__left__help-center {
+    display: flex;
+    flex-direction: row;
+}
+
+.musta-rivi__left__help-center__linkki {}
+
+.musta-rivi__right {
+    display: flex;
+    flex-direction: row;
+    gap: 17px;
+}
+
+.submit-request {}
+
+.submit-request__button {
+    background-color: #17191b;
+    border: solid 0.5px #ffffff;
+    border-radius: 8px;
+    color: white;
+    text-align: center;
+    padding: 8px 21px;
+
+
+}
+
+.profil-kirjaudu {
+    padding: 0;
+    margin-bottom: 0;
+}
+
+.profil-kirjaudu__button {
+    background-color: #4C5FD5;
+    color: white;
+    text-align: center;
+    border-radius: 8px;
+    padding: 9px 33px;
+}
+
+
+.sivun-sisältö {}
+
+.sivun-violetipalkki {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #d9d8ec;
+    padding: 95px 30px 130px;
+}
+
+.how-can-we-help {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    font-family: "op light";
+    font-size: 72px;
+    margin-bottom: 18px;
+
+}
+
+.sivun-violetipalkki__search {
+    display: flex;
+    color: black;
+    height: 70px;
+    width: 725px;
+    position: relative;
+}
+
+.sivun-violetipalkki__search__place {
+    display: flex;
+    flex-direction: row;
+    flex: 1;
+    font-size: 18px;
+    padding-right: 360px;
+    padding-left: 10px;
+    border-radius: 5px;
+}
+
+.sivun-violetipalkki__search__place__arrow {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    position: absolute;
+    right: 10px;
+    top: 25px;
+}
+
+.sivun-valkoinenpalkki {
+    display: flex;
+    flex-direction: column;
+}
+
+.sivun-valkoinenpalkki__first-row {
+    display: flex;
+    flex-direction: row;
+    margin: 175px 185px 80px 185px;
+    gap: 40px;
+    text-align: left;
+}
+
+.branches {
+    display: flex;
+    flex-direction: row;
+}
+
+.section__sarake {
+    display: flex;
+    flex-direction: row;
+    flex: 1;
+    gap: 20px;
+}
+
+.branches__linkki {}
+
+.branches__kuvake {
+    display: flex;
+    flex-direction: row;
+}
+
+.branches__content {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.branches__pg {
+    font-size: 23px;
+}
+
+
+.learn-more {
+    color: #5b6de1;
+    font-size: 20px;
+
+}
+
+.manage-your-accaunt {}
+
+.manage-your-accaunt__linkki {}
+
+.manage-your-accaunt__kuvake {}
+
+.manage-your-accaunt__content {}
+
+.manage-your-accaunt__pg {
+    font-size: 23px;
+}
+
+.sivun-valkoinenpalkki__second-row {
+    display: flex;
+    flex-direction: row;
+    margin: 0 185px 80px 185px;
+    gap: 40px;
+}
+
+.manage-organizations {}
+
+.manage-organizations__linkki {}
+
+.manage-organizations__kuvake {}
+
+.manage-organizations__content {}
+
+.manage-organizations__pg {
+    font-size: 23px;
+}
+
+
+.manage-billing {}
+
+.manage-billing__linkki {}
+
+.manage-billing__kuvake {}
+
+.manage-billing__content {}
+
+.manage-billing__pg {
+    font-size: 23px;
+}
+
+
+.sivun-valkoinenpalkki__third-row {
+    display: flex;
+    flex-direction: row;
+    margin: 0px 185px 135px 185px;
+    gap: 40px;
+}
+
+.authenticate {}
+
+.authenticate__linkki {}
+
+.authenticate__kuvake {}
+
+.authenticate__content {}
+
+.authenticate__pg {
+    font-size: 23px;
+}
+
+.support {}
+
+.support__linkki {}
+
+.support__kuvake {}
+
+.support__content {}
+
+.support__pg {
+    font-size: 23px;
+}
+
+.sivun-alapalkki__musta-alue {
+    background-color: #000000;
+    color: #ffffff;
+    display: flex;
+    flex-direction: row;
+    padding: 0 100px 0px 30px;
+    font-size: 16px;
+    height: 400px;
+}
+
+.sivun-alapalkki__musta-alue a:any-link {
+    color: white;
+}
+
+.footer__sarake {
+    display: flex;
+    flex-direction: column;
+    padding: 0 78px;
+
+}
+
+.abstract {}
+
+.abstract__otsikko {}
+
+.abstract__sivut {
+    display: flex;
+    flex-direction: column;
+}
+
+.abstract__sivut__sivu {}
+
+
+.resources {}
+
+.resources__otsikko {}
+
+.resources__sivut {
+    display: flex;
+    flex-direction: column;
+}
+
+.resources__sivut__sivu {}
+
+
+.community {}
+
+.community__otsikko {}
+
+.community__sivut {
+    display: flex;
+    flex-direction: column;
+}
+
+.community__sivut__sivu {}
+
+
+
+
+.company {}
+
+.company__otsikko {}
+
+.company__sivut {
+    display: flex;
+    flex-direction: column;
+}
+
+.company__sivut__sivu {}
+
+
+
+
+.contact-us {}
+
+.contact-us__otsikko {
+    padding-top: 30px;
+}
+
+.contact-us__sivut {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 100px;
+}
+
+..contact-us__sivut__sivu {}
+
+
+.copyright-2025 {
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+    padding: 250px 0 0 60px;
+
+}
+
+.copyright-2022 {
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+}
